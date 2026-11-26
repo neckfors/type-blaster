@@ -22,6 +22,8 @@ Play online: https://neckfors.github.io/type-blaster/
 - **Players:** pick or create a player (name only, no password) on the start screen. Each player keeps their own settings, best scores and multiplication grid in this browser. **Guest** saves nothing. The first player created adopts progress saved before players existed.
 - Esc pauses. Works with a keyboard, and with the on-screen keyboard on phones and tablets.
 
+The icon (an alien being zapped) is in `icons/`; it shows on the browser tab and when the page is added to a home screen.
+
 ## Run locally
 Any static file server works, for example:
 
